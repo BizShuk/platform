@@ -30,6 +30,10 @@
 	path = superset
 	url = https://github.com/BizShuk/superset.git
 	branch = master
+[submodule "test_platform"]
+	path = test_platform
+	url = https://github.com/bizshuk/test_platform.git
+	branch = master
 [submodule "webhook-server"]
 	path = webhook-server
 	url = https://github.com/BizShuk/webhook-server.git
