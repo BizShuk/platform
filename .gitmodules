@@ -26,6 +26,10 @@
 	path = rnet
 	url = https://github.com/BizShuk/rnet.git
 	branch = master
+[submodule "seo"]
+	path = seo
+	url = https://github.com/BizShuk/seo.git
+	branch = master
 [submodule "superset"]
 	path = superset
 	url = https://github.com/BizShuk/superset.git
