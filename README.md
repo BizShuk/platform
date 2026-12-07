@@ -62,16 +62,18 @@ git submodule foreach 'git status --short'
 
 ## Claude Code Marketplace
 
-本 repo 同時是一個 `Claude Code marketplace`（plugin 的目錄），登記三個 plugin：
+本 repo 同時是一個 `Claude Code marketplace`（plugin 的目錄），主要的 plugin 如下，完整清單見 `.claude-plugin/marketplace.json`：
 
 | Plugin | Source | 內容 |
 | --- | --- | --- |
+| `ads` | `github:bizshuk/ads` | `ads-spec` skill：服務與根網域接 AdSense 要填的值、步驟與檢查 |
 | `gosdk` | `github:BizShuk/gosdk` | 11 個 Go skills（code-quality / dev / mvc / naming / network / performance-tuning / profiling / tui 等）與 `golang-refactor` agent |
 | `inf` | `github:BizShuk/inf` | 4 個基礎設施 skills：`docker`、`dockerize`、`npm-package`、`dns-sd` |
 | `n8n` | `github:BizShuk/n8n` | `n8n-management` skill：Docker 啟動、queue worker、`pkg/` workflow 部署生命週期 |
 
 ```bash
 /plugin marketplace add BizShuk/platform
+/plugin install ads@platform
 /plugin install gosdk@platform
 /plugin install inf@platform
 /plugin install n8n@platform

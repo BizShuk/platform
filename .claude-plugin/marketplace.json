@@ -12,6 +12,22 @@
   },
   "plugins": [
     {
+      "name": "ads",
+      "source": {
+        "source": "github",
+        "repo": "bizshuk/ads"
+      },
+      "description": "Publisher-side web ads toolkit: what a shuks.dev service and the root domain need for Google AdSense, with values, owners and checks.",
+      "category": "development",
+      "keywords": [
+        "ads",
+        "adsense",
+        "ads-txt",
+        "privacy-policy",
+        "csp"
+      ]
+    },
+    {
       "name": "feedback",
       "source": {
         "source": "github",
