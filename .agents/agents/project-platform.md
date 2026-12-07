@@ -47,6 +47,7 @@ skills: [agent-spec]
 
 | Agent | 關係 | 依據 |
 | :--- | :--- | :--- |
+| `project-ads` | 子專案 | 目錄結構 |
 | `project-feedback` | 子專案 | 目錄結構 |
 | `project-gosdk` | 子專案 | 目錄結構 |
 | `project-identity` | 子專案 | 目錄結構 |
@@ -57,7 +58,6 @@ skills: [agent-spec]
 | `project-seo` | 子專案 | 目錄結構 |
 | `project-superset` | 子專案 | 目錄結構 |
 | `project-test-platform` | 子專案 | 目錄結構 |
-| `project-vscode-shuk` | 子專案 | 目錄結構 |
 | `project-webhook-server` | 子專案 | 目錄結構 |
 
 Function agents:
