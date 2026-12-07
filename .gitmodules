@@ -1,6 +1,6 @@
-[submodule "ad"]
-	path = ad
-	url = https://github.com/bizshuk/ad.git
+[submodule "ads"]
+	path = ads
+	url = https://github.com/bizshuk/ads.git
 	branch = master
 [submodule "feedback"]
 	path = feedback
