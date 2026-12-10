@@ -48,7 +48,7 @@
   `docs/terminology.md` / `docs/memory/` 是`每個 repo`的責任，本 repo 也不例外。
 - `Remote URL 大小寫統一為 BizShuk`：GitHub 的 owner 名稱不分大小寫，但混用會讓
   `.gitmodules` 與 `.git/config` 的字面值比對失敗，也讓 grep 稽核漏抓。
-- `architecture 已退場 (2026-09-07)`：內容整份併入 `inf/docs/architecture/`。
+- `architecture 已退場 (2026-09-07)`：內容整份併入 inf，現位於 `inf/skills/inf-architecture/references/`。
   部署事實（`inf/hosts/`）與部署格式（`deployment.yml`）本來就同屬 inf，
   另立一個 repo 只會讓同一組事實有兩個擁有者。成員數因此從 9 降為 8。
 - `.gitmodules 依 submodule 名稱字母排序`：新增成員時有唯一正確的插入位置，避免
