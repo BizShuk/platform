@@ -17,6 +17,8 @@
 | [`cloud`](cloud/) | 實體機器佈建 | 讓任何一台機器能`從空碟重灌回到可用狀態`，不依賴任何人的記憶 |
 | [`inf`](inf/) | 本地基礎設施與可觀測性 | 本機的 Grafana LGTM Stack、告警、資料儲存與本地語音辨識 |
 | [`gosdk`](gosdk/) | Go 共用函式庫 | 設定管理、儲存、觀測、CLI 子命令等可重用模組 |
+| [`pythonsdk`](pythonsdk/) | Python 共用函式庫 | 與 gosdk/config 相同的分層設定載入與 vault 解密 |
+| [`nodejssdk`](nodejssdk/) | Node.js 共用函式庫 | 與 gosdk/config 相同的分層設定載入與 vault 解密 |
 | [`feedback`](feedback/) | 網站意見回饋 | 一個 `<script>` 標籤，讓任何網站長出「意見回饋」標籤 |
 | [`rnet`](rnet/) | 同網段網路工具 | 監看一個網段上的即時流量，以及 DNS-SD 服務發現 |
 | [`n8n`](n8n/) | AI 工作流平台 | 可自架的 n8n，執行平台與工作流原始碼放在同一個 repo |
