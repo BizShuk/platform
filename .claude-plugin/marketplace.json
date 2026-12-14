@@ -111,6 +111,36 @@
       ]
     },
     {
+      "name": "nodejssdk",
+      "source": {
+        "source": "github",
+        "repo": "bizshuk/nodejssdk"
+      },
+      "description": "Node.js SDK usage — gosdk-compatible layered config, app directories, vault, git-tag pinned install.",
+      "category": "development",
+      "keywords": [
+        "nodejssdk",
+        "config",
+        "vault",
+        "sdk"
+      ]
+    },
+    {
+      "name": "pythonsdk",
+      "source": {
+        "source": "github",
+        "repo": "bizshuk/pythonsdk"
+      },
+      "description": "Python SDK usage — gosdk-compatible layered config, app directories, vault, git-tag pinned install.",
+      "category": "development",
+      "keywords": [
+        "pythonsdk",
+        "config",
+        "vault",
+        "sdk"
+      ]
+    },
+    {
       "name": "superset",
       "source": {
         "source": "github",
