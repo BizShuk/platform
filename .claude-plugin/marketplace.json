@@ -141,10 +141,10 @@
       ]
     },
     {
-      "name": "security",
+      "name": "securitysdk",
       "source": {
         "source": "github",
-        "repo": "bizshuk/security"
+        "repo": "bizshuk/securitysdk"
       },
       "description": "Upload defense toolkit: wiring the layered gate / sanitize / ClamAV scan into a service, mapping rejections to HTTP status, and testing upload endpoints with hostile fixtures.",
       "category": "development",
