@@ -2,59 +2,74 @@
 	path = ads
 	url = https://github.com/bizshuk/ads.git
 	branch = master
+	ignore = all
 [submodule "feedback"]
 	path = feedback
 	url = https://github.com/BizShuk/feedback.git
 	branch = master
+	ignore = all
 [submodule "gosdk"]
 	path = gosdk
 	url = https://github.com/BizShuk/gosdk.git
 	branch = master
+	ignore = all
 [submodule "identity"]
 	path = identity
 	url = https://github.com/BizShuk/identity.git
 	branch = master
+	ignore = all
 [submodule "inf"]
 	path = inf
 	url = https://github.com/BizShuk/inf.git
 	branch = master
+	ignore = all
 [submodule "n8n"]
 	path = n8n
 	url = https://github.com/BizShuk/n8n.git
 	branch = master
+	ignore = all
 [submodule "nodejssdk"]
 	path = nodejssdk
 	url = https://github.com/bizshuk/nodejssdk.git
 	branch = master
+	ignore = all
 [submodule "payment"]
 	path = payment
 	url = https://github.com/BizShuk/payment.git
 	branch = master
+	ignore = all
 [submodule "pythonsdk"]
 	path = pythonsdk
 	url = https://github.com/bizshuk/pythonsdk.git
 	branch = master
+	ignore = all
 [submodule "rnet"]
 	path = rnet
 	url = https://github.com/BizShuk/rnet.git
 	branch = master
+	ignore = all
 [submodule "securitysdk"]
 	path = securitysdk
 	url = https://github.com/bizshuk/securitysdk.git
 	branch = master
+	ignore = all
 [submodule "seo"]
 	path = seo
 	url = https://github.com/BizShuk/seo.git
 	branch = master
+	ignore = all
 [submodule "superset"]
 	path = superset
 	url = https://github.com/BizShuk/superset.git
 	branch = master
+	ignore = all
 [submodule "test_platform"]
 	path = test_platform
 	url = https://github.com/bizshuk/test_platform.git
 	branch = master
+	ignore = all
 [submodule "webhook-server"]
 	path = webhook-server
 	url = https://github.com/BizShuk/webhook-server.git
 	branch = master
+	ignore = all
